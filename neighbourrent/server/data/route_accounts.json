@@ -1,0 +1,53 @@
+[
+  {
+    "id": "acc_NR_LINKED_RAJESH",
+    "userId": "user-owner-pro",
+    "userName": "Rajesh Kumar Patel",
+    "userRole": "owner",
+    "email": "rajesh.owner@neighbourrent.demo",
+    "phone": "+91 98271 11223",
+    "businessType": "proprietorship",
+    "status": "pending_approval",
+    "kycStatus": "verified",
+    "bankAccountAdded": true,
+    "bankAccountLast4": "4829",
+    "ifscPrefix": "SBIN000",
+    "eligibleForTransfers": false,
+    "notes": "Awaiting platform merchant Route approval from Razorpay Risk Team",
+    "createdAt": "2025-10-10T12:00:00.000Z"
+  },
+  {
+    "id": "acc_NR_LINKED_AMIT",
+    "userId": "user-owner-free",
+    "userName": "Amit Verma",
+    "userRole": "owner",
+    "email": "amit.verma@neighbourrent.demo",
+    "phone": "+91 98271 44556",
+    "businessType": "individual",
+    "status": "pending_approval",
+    "kycStatus": "submitted",
+    "bankAccountAdded": true,
+    "bankAccountLast4": "9103",
+    "ifscPrefix": "HDFC000",
+    "eligibleForTransfers": false,
+    "notes": "Individual KYC under verification",
+    "createdAt": "2025-10-15T14:30:00.000Z"
+  },
+  {
+    "id": "acc_NR_LINKED_SUNITA",
+    "userId": "srv-user-1",
+    "userName": "Sunita Sen",
+    "userRole": "provider",
+    "email": "sunita.cleaning@neighbourrent.demo",
+    "phone": "+91 98271 77889",
+    "businessType": "individual",
+    "status": "pending_approval",
+    "kycStatus": "verified",
+    "bankAccountAdded": true,
+    "bankAccountLast4": "6211",
+    "ifscPrefix": "PUNB000",
+    "eligibleForTransfers": false,
+    "notes": "Service provider onboarding completed",
+    "createdAt": "2025-11-01T10:00:00.000Z"
+  }
+]
